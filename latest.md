@@ -1,13 +1,13 @@
 # Audyt jakości danych `stock`
 
-Wygenerowano: **2026-12-29 21:00 CET**. Zakres: od początku każdego źródła **do 2026-12-29 włącznie**. Raport jest wynikiem odczytowej kontroli całej dostępnej historii w tym zakresie.
+Wygenerowano: **2026-12-30 21:00 CET**. Zakres: od początku każdego źródła **do 2026-12-30 włącznie**. Raport jest wynikiem odczytowej kontroli całej dostępnej historii w tym zakresie.
 
 ## Wynik w skrócie
 
 | Źródło | Pierwsza data | Ostatnia data | Sesje | Rekordy | Rekordy z błędem | Znane wyjątki / wyłączenia | Ostrzeżenia |
 |---|---|---|---:|---:|---:|---:|---:|
-| `daily_quotes_gpw` | 2001-01-02 | 2026-12-28 | 6,506 | 2,466,103 | 6,343 | 0 | 1 |
-| `statica_trades` | 2026-09-16 | 2026-12-29 | 72 | 19,129,131 | 0 | 348 plików | 0 |
+| `daily_quotes_gpw` | 2001-01-02 | 2026-12-29 | 6,507 | 2,466,504 | 6,299 | 0 | 1 |
+| `statica_trades` | 2026-09-16 | 2026-12-30 | 73 | 19,311,581 | 0 | 348 plików | 0 |
 
 **Interpretacja:** „błąd” oznacza wartości naruszające podstawowe reguły źródła; „ostrzeżenie” oznacza lukę lub odstępstwo wymagające oceny. Brak błędów nie certyfikuje wykonalności transakcji ani poprawności każdego instrumentu.
 
@@ -17,8 +17,8 @@ Wygenerowano: **2026-12-29 21:00 CET**. Zakres: od początku każdego źródła 
 
 ### `daily_quotes_gpw`
 
-- **BŁĄD:** 6343 rekordów z niedozwolonymi/pustymi wartościami w 698 sesjach (np. 2001-01-02: 76, 2001-01-03: 75, 2001-01-04: 80, 2001-01-05: 74, 2001-01-08: 73, 2001-01-09: 74, 2001-01-10: 78, 2001-01-11: 75).
-- **OSTRZEŻENIE:** Brak danych dla 2026-12-29, choć inne źródło ma tę datę. Możliwy spóźniony import lub różny zakres źródeł.
+- **BŁĄD:** 6299 rekordów z niedozwolonymi/pustymi wartościami w 691 sesjach (np. 2001-01-02: 76, 2001-01-03: 75, 2001-01-04: 80, 2001-01-05: 74, 2001-01-08: 73, 2001-01-09: 74, 2001-01-10: 78, 2001-01-11: 75).
+- **OSTRZEŻENIE:** Brak danych dla 2026-12-30, choć inne źródło ma tę datę. Możliwy spóźniony import lub różny zakres źródeł.
 
 | Okres | Sesje | Rekordy | Rekordy z błędem | Znane wyjątki | Bez transakcji* |
 |---|---:|---:|---:|---:|---:|
@@ -47,7 +47,7 @@ Wygenerowano: **2026-12-29 21:00 CET**. Zakres: od początku każdego źródła 
 | 2023 | 250 | 105,515 | 0 | 0 | 10,190 |
 | 2024 | 249 | 102,739 | 0 | 0 | 10,924 |
 | 2025 | 249 | 100,665 | 0 | 0 | 10,200 |
-| 2026 | 249 | 99,889 | 44 | 0 | 8,025 |
+| 2026 | 250 | 100,290 | 0 | 0 | 8,048 |
 
 ### `statica_trades`
 
@@ -58,7 +58,7 @@ Wygenerowano: **2026-12-29 21:00 CET**. Zakres: od początku każdego źródła 
 | 2026-09 | 11 | 2,677,732 | 0 | 0 | 0 |
 | 2026-10 | 22 | 5,935,567 | 0 | 0 | 0 |
 | 2026-11 | 20 | 5,589,563 | 0 | 0 | 0 |
-| 2026-12 | 19 | 4,926,269 | 0 | 0 | 0 |
+| 2026-12 | 20 | 5,108,719 | 0 | 0 | 0 |
 
 ## Uzgodnienie plików transakcyjnych
 
@@ -80,6 +80,7 @@ Porównanie `statica_import_files.row_count` z liczbą zachowanych wierszy `stat
 | 2026-10-01 | 13,357 | 0 | 0 | 0 | 0 |
 | 2026-10-07 | 367 | 0 | 0 | 0 | 0 |
 | 2026-12-29 | 757 | 0 | 0 | 0 | 0 |
+| 2026-12-30 | 14,159 | 0 | 0 | 0 | 0 |
 
 ## Zakres kontroli i ograniczenia
 
