@@ -1,24 +1,25 @@
 # Audyt jakości danych `stock`
 
-Wygenerowano: **2026-12-30 21:00 CET**. Zakres: od początku każdego źródła **do 2026-12-30 włącznie**. Raport jest wynikiem odczytowej kontroli całej dostępnej historii w tym zakresie.
+Wygenerowano: **2026-12-31 21:00 CET**. Zakres: od początku każdego źródła **do 2026-12-31 włącznie**. Raport jest wynikiem odczytowej kontroli całej dostępnej historii w tym zakresie.
 
 ## Wynik w skrócie
 
 | Źródło | Pierwsza data | Ostatnia data | Sesje | Rekordy | Rekordy z błędem | Znane wyjątki / wyłączenia | Ostrzeżenia |
 |---|---|---|---:|---:|---:|---:|---:|
-| `daily_quotes_gpw` | 2001-01-02 | 2026-12-29 | 6,507 | 2,466,504 | 6,299 | 0 | 1 |
+| `daily_quotes_gpw` | 2001-01-02 | 2026-12-30 | 6,508 | 2,466,905 | 6,299 | 0 | 0 |
 | `statica_trades` | 2026-09-16 | 2026-12-30 | 73 | 19,311,581 | 0 | 348 plików | 0 |
 
 **Interpretacja:** „błąd” oznacza wartości naruszające podstawowe reguły źródła; „ostrzeżenie” oznacza lukę lub odstępstwo wymagające oceny. Brak błędów nie certyfikuje wykonalności transakcji ani poprawności każdego instrumentu.
 
 **Znane wyłączenia Statica:** 348 historycznych plików (282,509 usuniętych wierszy) jest pokazanych osobno, bez ostrzeżenia o bieżącej niespójności. Każdy plik jest porównywany z dokładnym stanem w `configs/data_quality_statica_known_exclusions.csv`; zmiana liczników, metadanych lub zakresu zachowanych linii ponownie uruchomi ostrzeżenie.
 
+**OSTRZEŻENIE:** żadne źródło nie ma danych dla 2026-12-31; możliwy dzień wolny od handlu albo wspólne opóźnienie importów. Wymaga potwierdzenia kalendarzem GPW.
+
 ## Ustalenia według źródeł
 
 ### `daily_quotes_gpw`
 
 - **BŁĄD:** 6299 rekordów z niedozwolonymi/pustymi wartościami w 691 sesjach (np. 2001-01-02: 76, 2001-01-03: 75, 2001-01-04: 80, 2001-01-05: 74, 2001-01-08: 73, 2001-01-09: 74, 2001-01-10: 78, 2001-01-11: 75).
-- **OSTRZEŻENIE:** Brak danych dla 2026-12-30, choć inne źródło ma tę datę. Możliwy spóźniony import lub różny zakres źródeł.
 
 | Okres | Sesje | Rekordy | Rekordy z błędem | Znane wyjątki | Bez transakcji* |
 |---|---:|---:|---:|---:|---:|
@@ -47,7 +48,7 @@ Wygenerowano: **2026-12-30 21:00 CET**. Zakres: od początku każdego źródła 
 | 2023 | 250 | 105,515 | 0 | 0 | 10,190 |
 | 2024 | 249 | 102,739 | 0 | 0 | 10,924 |
 | 2025 | 249 | 100,665 | 0 | 0 | 10,200 |
-| 2026 | 250 | 100,290 | 0 | 0 | 8,048 |
+| 2026 | 251 | 100,691 | 0 | 0 | 8,069 |
 
 ### `statica_trades`
 
